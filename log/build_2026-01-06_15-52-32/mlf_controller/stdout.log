@@ -1,0 +1,45 @@
+running egg_info
+creating ../../build/mlf_controller/mlf_controller.egg-info
+writing ../../build/mlf_controller/mlf_controller.egg-info/PKG-INFO
+writing dependency_links to ../../build/mlf_controller/mlf_controller.egg-info/dependency_links.txt
+writing entry points to ../../build/mlf_controller/mlf_controller.egg-info/entry_points.txt
+writing requirements to ../../build/mlf_controller/mlf_controller.egg-info/requires.txt
+writing top-level names to ../../build/mlf_controller/mlf_controller.egg-info/top_level.txt
+writing manifest file '../../build/mlf_controller/mlf_controller.egg-info/SOURCES.txt'
+reading manifest file '../../build/mlf_controller/mlf_controller.egg-info/SOURCES.txt'
+writing manifest file '../../build/mlf_controller/mlf_controller.egg-info/SOURCES.txt'
+running build
+running build_py
+creating /home/deenadayal/mlf_ws/build/mlf_controller/build
+creating /home/deenadayal/mlf_ws/build/mlf_controller/build/lib
+creating /home/deenadayal/mlf_ws/build/mlf_controller/build/lib/mlf_controller
+copying mlf_controller/__init__.py -> /home/deenadayal/mlf_ws/build/mlf_controller/build/lib/mlf_controller
+copying mlf_controller/tf_broadcaster.py -> /home/deenadayal/mlf_ws/build/mlf_controller/build/lib/mlf_controller
+copying mlf_controller/pose_listener.py -> /home/deenadayal/mlf_ws/build/mlf_controller/build/lib/mlf_controller
+copying mlf_controller/follower_controller.py -> /home/deenadayal/mlf_ws/build/mlf_controller/build/lib/mlf_controller
+running install
+running install_lib
+creating /home/deenadayal/mlf_ws/install/mlf_controller/lib/python3.10/site-packages/mlf_controller
+copying /home/deenadayal/mlf_ws/build/mlf_controller/build/lib/mlf_controller/__init__.py -> /home/deenadayal/mlf_ws/install/mlf_controller/lib/python3.10/site-packages/mlf_controller
+copying /home/deenadayal/mlf_ws/build/mlf_controller/build/lib/mlf_controller/tf_broadcaster.py -> /home/deenadayal/mlf_ws/install/mlf_controller/lib/python3.10/site-packages/mlf_controller
+copying /home/deenadayal/mlf_ws/build/mlf_controller/build/lib/mlf_controller/pose_listener.py -> /home/deenadayal/mlf_ws/install/mlf_controller/lib/python3.10/site-packages/mlf_controller
+copying /home/deenadayal/mlf_ws/build/mlf_controller/build/lib/mlf_controller/follower_controller.py -> /home/deenadayal/mlf_ws/install/mlf_controller/lib/python3.10/site-packages/mlf_controller
+byte-compiling /home/deenadayal/mlf_ws/install/mlf_controller/lib/python3.10/site-packages/mlf_controller/__init__.py to __init__.cpython-310.pyc
+byte-compiling /home/deenadayal/mlf_ws/install/mlf_controller/lib/python3.10/site-packages/mlf_controller/tf_broadcaster.py to tf_broadcaster.cpython-310.pyc
+byte-compiling /home/deenadayal/mlf_ws/install/mlf_controller/lib/python3.10/site-packages/mlf_controller/pose_listener.py to pose_listener.cpython-310.pyc
+byte-compiling /home/deenadayal/mlf_ws/install/mlf_controller/lib/python3.10/site-packages/mlf_controller/follower_controller.py to follower_controller.cpython-310.pyc
+running install_data
+creating /home/deenadayal/mlf_ws/install/mlf_controller/share/ament_index
+creating /home/deenadayal/mlf_ws/install/mlf_controller/share/ament_index/resource_index
+creating /home/deenadayal/mlf_ws/install/mlf_controller/share/ament_index/resource_index/packages
+copying resource/mlf_controller -> /home/deenadayal/mlf_ws/install/mlf_controller/share/ament_index/resource_index/packages
+copying package.xml -> /home/deenadayal/mlf_ws/install/mlf_controller/share/mlf_controller
+creating /home/deenadayal/mlf_ws/install/mlf_controller/share/mlf_controller/launch
+copying launch/mlf_system.launch.py -> /home/deenadayal/mlf_ws/install/mlf_controller/share/mlf_controller/launch
+running install_egg_info
+Copying ../../build/mlf_controller/mlf_controller.egg-info to /home/deenadayal/mlf_ws/install/mlf_controller/lib/python3.10/site-packages/mlf_controller-0.0.0-py3.10.egg-info
+running install_scripts
+Installing follower_controller script to /home/deenadayal/mlf_ws/install/mlf_controller/lib/mlf_controller
+Installing pose_listener script to /home/deenadayal/mlf_ws/install/mlf_controller/lib/mlf_controller
+Installing tf_broadcaster script to /home/deenadayal/mlf_ws/install/mlf_controller/lib/mlf_controller
+writing list of installed files to '/home/deenadayal/mlf_ws/build/mlf_controller/install.log'

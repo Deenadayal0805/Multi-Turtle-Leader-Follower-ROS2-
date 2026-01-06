@@ -1,0 +1,5 @@
+[console_scripts]
+follower_controller = mlf_controller.follower_controller:main
+pose_listener = mlf_controller.pose_listener:main
+tf_broadcaster = mlf_controller.tf_broadcaster:main
+

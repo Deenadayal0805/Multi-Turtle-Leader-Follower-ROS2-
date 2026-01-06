@@ -1,0 +1,6 @@
+source;share/mlf_controller/hook/pythonpath.ps1
+source;share/mlf_controller/hook/pythonpath.dsv
+source;share/mlf_controller/hook/pythonpath.sh
+source;share/mlf_controller/hook/ament_prefix_path.ps1
+source;share/mlf_controller/hook/ament_prefix_path.dsv
+source;share/mlf_controller/hook/ament_prefix_path.sh
